@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To Do List</title>
+    <link rel="stylesheet" href="sc.css">
+</head>
+<body>
+
+    <div class="todo-box">
+        <h2>My To Do List</h2>
+
+        <input class="inp" type="text" id="input" placeholder="Enter your todo">
+
+        <div class="btn-box">
+            <button class="btn" id="add-btn" onclick="additem()">Add</button>
+            <button id="update_btn" class="hide" onclick="updateItem()">Update</button>
+        </div>
+
+        <ul class="u" id="list"></ul>
+    </div>
+
+    <script src="ap.js"></script>
+</body>
+</html>

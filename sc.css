@@ -1,0 +1,196 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #050505;
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+.todo-box{
+    width: 100%;
+    max-width: 430px;
+    padding: 30px;
+    background: linear-gradient(145deg, #1a0000, #050505);
+    border-radius: 20px;
+    box-shadow: 
+        0 0 25px #800000,
+        inset 0 0 15px #300000;
+    border: 1px solid #800000;
+    transition: 0.4s;
+}
+
+.todo-box:hover{
+    transform: translateY(-5px);
+    box-shadow:
+        0 0 40px #b00000,
+        inset 0 0 20px #400000;
+}
+
+.todo-box h2{
+    text-align: center;
+    color: #b30000;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+    font-size: 28px;
+    letter-spacing: 1px;
+}
+
+.inp{
+    width: 100%;
+    padding: 14px;
+    background: #0d0d0d;
+    color: white;
+    border: 1px solid #800000;
+    border-radius: 10px;
+    transition: 0.3s;
+    font-size: 16px;
+    margin-bottom: 15px;
+}
+
+.inp::placeholder{
+    color: #b7b7b7;
+}
+
+.inp:focus{
+    outline: none;
+    box-shadow: 0 0 15px #800000;
+    border-color: #b30000;
+}
+
+.btn-box{
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.btn,
+#update_btn{
+    flex: 1;
+    padding: 12px 18px;
+    background: #800000;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+    font-size: 16px;
+}
+
+.btn:hover,
+#update_btn:hover{
+    background: #b30000;
+    transform: scale(1.03);
+}
+
+.hide{
+    display: none;
+}
+
+.u{
+    padding: 0;
+    margin-top: 10px;
+}
+
+.u li{
+    list-style: none;
+    background: #111;
+    color: white;
+    padding: 12px 14px;
+    margin-top: 12px;
+    border-radius: 12px;
+    border-left: 5px solid #800000;
+    box-shadow: 0 0 12px #400000;
+    transition: 0.3s;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.u li:hover{
+    transform: translateX(5px);
+    box-shadow: 0 0 20px #900000;
+}
+
+.u li span{
+    flex: 1;
+    word-break: break-word;
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+.action-btns{
+    display: flex;
+    gap: 8px;
+}
+
+.edit-btn{
+    padding: 8px 14px;
+    background: #8b0000;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+    font-size: 14px;
+}
+
+.edit-btn:hover{
+    background: #c00000;
+    transform: scale(1.05);
+}
+
+.delete-btn{
+    padding: 8px 14px;
+    background: #2a0000;
+    color: white;
+    border: 1px solid #800000;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+    font-size: 14px;
+}
+
+.delete-btn:hover{
+    background: #5c0000;
+    transform: scale(1.05);
+}
+
+@media (max-width: 480px){
+    .todo-box{
+        padding: 22px 16px;
+    }
+
+    .todo-box h2{
+        font-size: 22px;
+    }
+
+    .btn-box{
+        flex-direction: column;
+    }
+
+    .btn,
+    #update_btn{
+        width: 100%;
+    }
+
+    .u li{
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .action-btns{
+        width: 100%;
+        justify-content: flex-end;
+    }
+}
